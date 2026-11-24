@@ -1,0 +1,34 @@
+### Slide Title: Why Does quantum computing matter for risk?
+
+**Executive Summary**
+Adversaries already steal encrypted data today for **future decryption**, creating an **immediate confidentiality risk**. Accelerating hardware timelines and **binding regulatory deadlines (2027–2035)** make cryptographic migration an urgent board priority.
+
+---
+
+**1. Risk and Regulation**
+* **Immediate Data Exposure:** Threat actors harvest encrypted financial and client records **now** to decrypt later.
+* **Trust Breakdown:** Quantum decryption compromises **data confidentiality**, **digital signatures**, and **market integrity**.
+* **Binding Deadlines:** Mandates require action this decade—**U.S. federal systems (2030–2031)**, **EU high-risk systems (2030)**, **UK FCA/NCSC (plans by 2028, transition by 2035)**, and **FINMA/ANSSI (2027)**.
+
+**2. Operational and Third-Party Exposure**
+* **Migration Gap:** Full enterprise transition takes **12–15 years**, outpacing projected **2030 threat timelines**.
+* **Vendor Inheritance:** Third-party vendors represent roughly **80%** of an enterprise's footprint, requiring **contractual migration commitments** under frameworks like **DORA**.
+* **Liability Gaps:** Retroactive decryption creates unresolved coverage ambiguities across **cyber**, **E&O**, and **D&O insurance**.
+
+**3. Accelerated Threat Horizon**
+* **Shrinking Barriers:** New breakthroughs cut the resources needed to break standard encryption from **20 million to under 1 million qubits**.
+* **2029 Targets:** Major providers (**IBM, Quantinuum**) target fault-tolerant systems by **2029**, supported by **\$12.6 billion** in 2025 investment.
+
+**4. Peer Review**
+* **Market Lag:** Fewer than **40%** of large enterprises have inventoried their encryption; only **9%** of tech leaders have a **defined roadmap**.
+* **Sectoral Weakness:** Only **8%** of surveyed Swiss financial institutions hold a roadmap; Hong Kong banks score **2.3/10** on preparedness.
+* **Tier-1 Mobilization:** Leading banks (**JPMorgan Chase, HSBC, Goldman Sachs, Wells Fargo**) and tech firms (**Apple, Google**) actively deploy **quantum-safe protections**.
+
+---
+
+**Conclusion**
+Quantum computing is a **present-day compliance, vendor, and confidentiality risk** requiring **immediate board oversight** before regulatory and threat timelines converge.
+
+---
+
+📑 Let me know if you want to refine any specific bullet or draft the next slide in your presentation.
