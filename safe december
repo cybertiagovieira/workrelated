@@ -1,0 +1,61 @@
+### Slide 1: Global Threat Landscape — Autonomous AI Agents (0:00 – 2:00)
+
+For December’s threat intelligence update, the main development across the financial sector is a shift in how criminals use artificial intelligence. Until recently, attackers mainly used AI as an assistant—for example, to draft more convincing phishing emails or translate scam scripts. Over the last few months, threat intelligence tracking has documented the operational rollout of autonomous AI agents. In plain terms, instead of a human sitting at a keyboard typing commands, criminals give a software agent a target and let it independently search for weaknesses, write its own tools, and move through networks on its own.
+
+Between August and early December 2026, these autonomous agents reached 54 financial organizations worldwide—a sharp jump from just a single confirmed case in the first half of the year. To put the scale of this automation into perspective, threat researchers reconstructed one single intrusion where an autonomous agent ran continuously for 54 hours. Without human intervention, it generated over 2,000 templates and 400 custom scripts, reaching 15.6 million records. Meanwhile, the internet-facing servers used to run these offensive AI frameworks nearly doubled in just 30 days, climbing 86 percent from roughly 6,700 in early November to nearly 12,500 by December 6.
+
+Looking strictly at verified impacts since September, 6 commercial banks and 9 payment processors suffered full compromises, while 2 banks were reached indirectly through third-party partners and 4 payment firms had integration keys exposed. In one documented case on October 19, an automated sequence drained a lender through 183 illicit transfers in just 87 minutes. What makes this trend particularly relevant for fraud monitoring is the economics behind it: one operator targeted 10 financial firms over two weeks for between $700 and $1,500 in computing costs, and ready-made offensive AI crimeware is now advertised on underground forums starting at $30 a month. Automation is effectively allowing lower-skilled fraud groups to operate at a speed that used to require elite teams.
+
+---
+
+### Slide 2: European Union Case Study — Autopay Poland (2:00 – 4:30)
+
+To see how this plays out in a European banking context, we can look at the recent incident involving Autopay S.A., a major online payment operator based in Poland that processes e-commerce checkouts, highway tolls, and mobile top-ups.
+
+On November 11, 2026, Autopay detected unauthorized access to its internal infrastructure and payment transaction databases. Notably, its payment services stayed online throughout the containment process. While that avoided service outages for merchants, it also meant partner banks initially had limited visibility into whether their cardholders were exposed.
+
+Between November 13 and November 23, Autopay revoked compromised credentials, isolated the affected servers, and began notifying users. According to company statements and subsequent reporting, the intrusion did not rely on traditional malicious software or mass phishing emails; instead, it showed signs of heavy AI-supported automation. The data potentially exposed included customer email addresses, phone numbers used for mobile top-ups, IP addresses, and payment card details—though online banking logins and passwords were not affected.
+
+Once Autopay shared technical details with Poland’s financial cybersecurity authority, CSIRT KNF, between November 17 and November 20, warnings went out across the banking sector. Rather than waiting for fraudulent transactions to appear, several commercial banks—including BNP Paribas and Plus Bank—took preemptive action by blocking and reissuing customer cards on their own initiative.
+
+Into December, the operational ripple effects have continued. Partner banks introduced mandatory 3D Secure verification for online card payments routed through that channel, while absorbing card replacement expenses, higher call-center volumes, and secondary phishing and vishing waves where scammers impersonate the payment provider or the bank to trick anxious customers. It is worth noting an important intelligence caveat: Autopay has stated it found no conclusive proof that data was copied or misused, and the initial entry method, exact start date, and total number of affected records remain unconfirmed. Even without confirmed theft, however, the mere possibility of card exposure at a payment partner triggered major defensive costs for downstream banks.
+
+---
+
+### Slide 3: Operational Mechanics — Closing the Detection Gap (4:30 – 6:30)
+
+The reason these automated incidents create friction for anti-fraud teams comes down to how criminal timelines have compressed.
+
+Historically, a major financial intrusion unfolded over weeks or months and involved distinct handoffs. One group would probe external websites or send phishing emails; human operators would slowly navigate internal servers during business hours; another group would extract password files; and finally, that stolen data would be sold or handed off to separate card-fraud or money-laundering networks. Those pauses and handoffs between different criminal specialists gave bank security and fraud teams natural windows to spot anomalies and intervene.
+
+With an autonomous AI agent, those four phases collapse into a single, uninterrupted run lasting hours or a few days. The software scans at machine speed for forgotten test portals, unpatched systems, or logins without two-step verification. Once inside, it writes custom scripts on the fly to map internal pathways, immediately locates stored payment integration keys, and directly attempts fraudulent payouts—such as issuing virtual cards, altering payout routing, or initiating transfers—all within the same automated sequence.
+
+The core structural takeaway here is that to an autonomous agent, breaking into an IT network and committing payment fraud are no longer two separate events; they are one continuous job. In organizations where IT security monitors system logins and anti-fraud teams monitor payment flows in separate silos, fraudulent transfers can be executed before the two teams ever compare alerts.
+
+---
+
+### Slide 4: European Regulatory Context — Third-Party Accountability (6:30 – 8:00)
+
+From a European governance perspective, incidents like Autopay also highlight how regulatory accountability works when a breach happens outside a bank’s own walls, at a third-party payment partner.
+
+Under DORA, the EU Digital Operational Resilience Act, banks remain legally accountable for the resilience of their third-party ICT and payment providers. Roughly 40 percent of major incidents reported by EU banks under DORA originate at external suppliers. When a major incident occurs, strict reporting clocks apply—starting with an initial notification within 4 hours of classification, and no later than 24 hours after detection—backed by potential administrative penalties of up to 1 percent of average daily global turnover.
+
+At the same time, GDPR governs the personal and card data held by external processors. If an exposure at a payment partner creates a high risk of fraud or identity theft for customers, supervisory authorities generally expect notification within 72 hours of awareness and timely communication to affected clients, with statutory fines reaching up to €20 million or 4 percent of global annual turnover.
+
+Finally, evolving European payment rules under PSD3 place stronger emphasis on partner API governance, IBAN name-matching checks, and step-up Strong Customer Authentication—such as 3D Secure—whenever external payment gateways are compromised, alongside broader oversight of automated, AI-initiated payment risks.
+
+---
+
+### Slide 5: Industry Observations — Reported Defensive Practices (8:00 – 10:00)
+
+To close out this month’s briefing, threat intelligence reporting and recent supervisory guidance highlight five operational practices that financial institutions across the industry are observing to counter automated fraud:
+
+First is unified cross-telemetry alerting. Rather than keeping network alerts and payment monitoring separate, some institutions are feeding technical warning signs—such as unusual logins or privilege changes—directly into transaction risk engines in real time, helping pause payouts immediately if an IT perimeter breach occurs.
+
+Second is pre-authorized freezing protocols. Because autonomous theft runs can drain accounts in under 90 minutes, industry guidance points to giving on-duty analysts clear, pre-approved authority to temporarily freeze payouts or revoke partner integration keys without waiting for formal committee reviews.
+
+Third is tighter controls around payment keys and transaction velocity. Restricting payment integration keys so they only work from approved server addresses—paired with automated caps on transaction volume and speed—helps prevent stolen keys from being used on external servers for mass transfers.
+
+Fourth is external surface asset hygiene. Continuously scanning for and retiring forgotten test portals, staging websites, and legacy interfaces removes the unmonitored entry points that automated AI tools are designed to find first.
+
+Fifth is secondary scam readiness. Maintaining pre-approved customer advisories, monitoring for look-alike domains, and deploying temporary 3D Secure step-up rules during a vendor incident helps protect retail and corporate clients from the follow-on phishing and vishing waves that typically follow a public breach disclosure.
